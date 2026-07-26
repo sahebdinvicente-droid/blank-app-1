@@ -1,5 +1,9 @@
 .streamlit/secrets.toml
 
+# App database (local financial data, never commit)
+data/*.db
+data/*.db-journal
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
